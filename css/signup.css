@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+
+.form{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    padding: 20px 30px 20px 30px;
+    height: 690px;
+    width: 500px;
+    border-radius: 5px;
+    background-color: rgb(93, 189, 189);
+   
+}
+
+h2{
+    font-size: 2.2rem;
+}
+
+label{
+    position: relative;
+    right: 180px;
+    margin: 15px 0 10px 0;
+    font-size: 1.2rem;
+}
+
+#confirm{
+    position: relative;
+    right: 155px;
+}
+
+input{
+    height: 42px;
+    border-radius: 5px;
+}
+
+#pass{
+    position: relative;
+    right: 165px;
+}
+
+input::placeholder{
+ padding-left:20px;
+ color: black;
+ font-size: 1rem;
+}
+
+span{
+    height: 20px;
+    margin-top: 5px;
+   color: red;
+}
+
+
+.button{
+    height: 40px;
+    margin-top: 30px;
+    border-radius: 5px;
+    font-size: 1.3rem;
+    background-color: green;
+}
+
+
+.button:hover{
+    background-color: rgb(26, 151, 26);
+    color: white;
+}
+
+
+.left{
+    position: relative;
+    left: -180px;
+}
+
+

@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0; 
+    box-sizing: border-box;
+}
+
+header{
+    height: 60px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+}
+
+.welcome-msg{
+    color: white;
+}
+
+
+.logout{
+    color: white;
+    text-decoration: none;
+    background-color: green;
+    height: 40px;
+    width: 100px;
+    text-align: center;
+    align-content: center;
+
+
+}
